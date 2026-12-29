@@ -1,5 +1,7 @@
 <div align="center">
 
+![AL-FAROOQ Logo](al-farooq.svg)
+
 # 🔒 AL-FAROOQ-lock
 
 ### AL-FAROOQ OS — True System-Wide Lock Screen (Pro Sound Engine)
